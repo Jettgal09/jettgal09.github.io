@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dev Vardhan Bhamu</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Dev Vardhan Bhamu, final-year Computer Science student in India. Machine learning and reinforcement learning projects, research internships and contact details.">
+<meta property="og:title" content="Dev Vardhan Bhamu">
+<meta property="og:description" content="Machine learning and reinforcement learning projects by a final-year Computer Science student.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jettgal09.github.io/">
+<meta property="og:image" content="https://jettgal09.github.io/media/rl.jpg">
+<link rel="canonical" href="https://jettgal09.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2333343b'/%3E%3Cpath d='M16 0v32M0 16h32' stroke='%23f2c037' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1f2025);--ink:light-dark(#222329,#f1f1ee);--soft:light-dark(#54565f,#b9bac2);--line:light-dark(#d9dade,#42434b);--road:#33343b;--yellow:#f2c037;--field:light-dark(#e6efe2,#2b3a2a);--link:light-dark(#2f5f26,#a9d39b)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Overpass,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+h1{font-size:clamp(38px,5.2vw,60px);line-height:1.05;font-weight:800;letter-spacing:-.015em}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.1;font-weight:800;letter-spacing:-.01em}
+h3{font-size:21px;line-height:1.25;font-weight:700}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,18px)}
+.hero{background:var(--road);color:#fff;border-bottom:6px solid var(--yellow)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:stretch}
+.lead{display:flex;flex-direction:column;padding-block:22px clamp(32px,4vw,56px)}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-bottom:auto;padding-bottom:48px}
+nav a{color:#fff;text-decoration:none;font-weight:600;padding-block:10px}
+nav a:hover{color:var(--yellow)}
+.lead>p{font-size:clamp(18px,1.7vw,21px);line-height:1.5;max-width:34em;margin-top:18px;color:#e6e6e8}
+.lead>.now{color:var(--yellow);font-weight:600;font-size:17px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:4px 20px 0;border-radius:6px;border:2px solid #fff;color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:#fff;color:var(--road)}
+.btn.main{background:var(--yellow);border-color:var(--yellow);color:#222329}
+.btn.main:hover{background:#ffd65c;border-color:#ffd65c}
+.sim{position:relative;min-height:440px;margin-right:calc(-1*max(5vw,18px,(100vw - 1240px)/2 + 5vw));overflow:hidden}
+.sim video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sim p{position:absolute;left:0;bottom:0;background:var(--road);padding:10px 16px 6px;font-size:14px;line-height:1.4}
+section{padding-block:clamp(44px,6vw,84px)}
+section+section{border-top:1px solid var(--line)}
+.intro{max-width:62ch;margin-top:14px;color:var(--soft)}
+.feat{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:34px;align-items:start}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair video{width:100%;aspect-ratio:1;border-radius:4px}
+figcaption{font-size:15px;line-height:1.45;margin-top:8px}
+.play{margin-top:14px;font:600 15px/1 Overpass,"Segoe UI",Arial,sans-serif;min-height:44px;padding:4px 16px 0;border-radius:6px;border:1px solid var(--soft);background:none;color:var(--ink);cursor:pointer}
+.play:hover{border-color:var(--ink)}
+.pts{padding-left:1.15em}.pts li{margin-bottom:10px}.pts li::marker{color:var(--link)}
+.tech{font-size:15px;color:var(--soft);margin-top:14px}
+.go{display:inline-block;font-weight:700;margin-top:10px;padding-block:8px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-top:clamp(36px,5vw,64px)}
+.two article{display:flex;flex-direction:column}
+.art{background:var(--field);border-radius:6px;padding:20px;height:330px;display:grid;place-items:center;margin-bottom:20px}
+.art svg{width:100%;height:100%}
+.cm{width:100%;max-width:430px;display:grid;grid-template-columns:92px repeat(4,minmax(0,1fr));gap:4px;font-size:14px;line-height:1.2}
+.cm b{display:grid;place-items:center;aspect-ratio:1.25;border-radius:3px;font-size:16px;padding-top:3px}
+.cm span{align-self:center}.cm .t{text-align:center;font-size:13px}
+.small{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(36px,5vw,56px);padding-top:30px;border-top:1px solid var(--line)}
+.small p{margin-top:8px;color:var(--soft);font-size:16px}
+.rows{margin-top:30px}
+.row{display:grid;grid-template-columns:190px minmax(0,1fr);gap:8px 36px;padding-block:22px;border-top:1px solid var(--line)}
+.row>p{color:var(--soft);font-weight:600}
+.row div p{margin-top:6px;max-width:68ch}
+.row .org{color:var(--soft);margin-top:2px}
+.green{background:var(--field)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(28px,5vw,80px)}
+dl{margin-top:22px}dt{font-weight:700;margin-top:16px}
+.aw{list-style:none;padding:0;margin-top:22px}.aw li{padding-block:12px;border-top:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}
+footer{background:var(--road);color:#fff;padding-block:clamp(44px,6vw,76px);border-top:6px solid var(--yellow)}
+footer p{margin-top:12px;color:#e6e6e8;max-width:56ch}
+@media(max-width:860px){.hero .wrap,.feat,.two,.cols{grid-template-columns:minmax(0,1fr)}.sim{margin-inline:calc(-1*max(5vw,18px));min-height:0;height:min(88vw,460px)}.lead{padding-bottom:8px}nav{padding-bottom:30px}.small{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.cm{grid-template-columns:78px repeat(4,minmax(0,1fr));font-size:13px}.art{padding:14px}.cm .t{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="lead">
+    <nav aria-label="Sections"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#education">Education and skills</a><a href="#contact">Contact</a></nav>
+    <h1>Dev Vardhan Bhamu</h1>
+    <p>I build machine learning systems and test hard whether they really work. Final-year Computer Science student at Shri Mata Vaishno Devi University, India.</p>
+    <p class="now">Looking for a six-month internship in machine learning, data or software. Available now, remote or on site.</p>
+    <div class="acts"><a class="btn main" href="mailto:vardhan05dev@gmail.com">Email me</a><a class="btn" href="https://github.com/Jettgal09">GitHub</a><a class="btn" href="https://www.linkedin.com/in/dev-vardhan-bhamu-74100843a/">LinkedIn</a></div>
+  </div>
+  <div class="sim"><video src="media/rl.mp4" poster="media/rl.jpg" muted loop playsinline preload="metadata" aria-label="Simulated city grid with nine junctions whose signals are run by the GridFlow-RL agent"></video><p>GridFlow-RL running nine junctions in my simulator</p></div>
+</div></header>
+
+<main>
+<section id="work"><div class="wrap">
+  <h2>GridFlow-RL: one small network for every traffic light</h2>
+  <p class="intro">A reinforcement learning agent that controls the signals of a whole city grid. It trained on 2×2 and 3×3 grids, and the same network runs on 4×4 and 6×6 grids without retraining.</p>
+  <div class="feat">
+    <div>
+      <div class="pair">
+        <figure><video src="media/actuated.mp4" poster="media/actuated.jpg" muted loop playsinline preload="metadata" aria-label="The same grid run by vehicle-actuated control"></video><figcaption><strong>Vehicle-actuated control</strong>, a standard method used as a baseline</figcaption></figure>
+        <figure><video src="media/rl.mp4" poster="media/rl.jpg" muted loop playsinline preload="metadata" aria-label="The grid run by the GridFlow-RL agent"></video><figcaption><strong>GridFlow-RL</strong>, facing the same cars, routes and accident</figcaption></figure>
+      </div>
+      <button class="play" id="play" type="button">Pause the simulations</button>
+    </div>
+    <div>
+      <ul class="pts">
+        <li>I wrote the simulator from scratch, with three-lane roads, queues that block the junction behind them, and real gridlock.</li>
+        <li>Traffic is fixed by a seed, so every controller faces exactly the same cars.</li>
+        <li>It is compared with tuned fixed-time, actuated and max-pressure control, on test seeds that training never saw.</li>
+        <li>A one-rule safety shield stops it from holding a green light that moves nobody.</li>
+        <li>The write-up also reports where it loses, and an input I designed that turned out not to help.</li>
+      </ul>
+      <p class="tech">Python, PyTorch, PPO, Stable-Baselines3, NumPy, Pygame</p>
+      <a class="go" href="https://github.com/Jettgal09/GridFlow-RL">Code, results and limits on GitHub</a>
+    </div>
+  </div>
+
+  <div class="two">
+    <article>
+      <div class="art"><div class="cm" id="cm" role="img" aria-label="Confusion matrix. Most errors are eosinophils and neutrophils mistaken for each other."></div></div>
+      <h3>Blood cell classification</h3>
+      <p class="intro">A VGG16 network fine-tuned to tell four types of white blood cell apart: 89.7% accuracy on 1,494 test images and a macro AUC of 0.985. Most mistakes are eosinophils and neutrophils, which look alike.</p>
+      <p class="intro">The public dataset contains augmented copies of the same cells, so the score is probably higher than it would be on new patients.</p>
+      <p class="tech">Python, PyTorch. With Kavya Arora. Table rows are the true cell type, columns the prediction.</p>
+      <a class="go" href="https://github.com/Jettgal09/Blood-Cell-Classification-VGG16">Blood cell code on GitHub</a>
+    </article>
+    <article>
+      <div class="art"><svg viewBox="0 0 400 230" role="img" aria-label="Diagram of the robot sweeping its distance sensor across 180 degrees and turning towards the longest clear reading"><g id="sweep"></g><g fill="none" stroke="currentColor" stroke-opacity=".28"><path d="M20 200a180 180 0 0 1 360 0M80 200a120 120 0 0 1 240 0M140 200a60 60 0 0 1 120 0M10 200h380"/></g><rect x="182" y="188" width="36" height="26" rx="5" fill="#33343b"/><rect x="176" y="192" width="6" height="18" rx="2" fill="currentColor"/><rect x="218" y="192" width="6" height="18" rx="2" fill="currentColor"/><circle cx="200" cy="190" r="6" fill="#f2c037"/><text id="clear" font-size="15" font-weight="700" fill="currentColor"></text></svg></div>
+      <h3>Smart Tunnel Explorer Bot</h3>
+      <p class="intro">A low-cost robot that explores tunnels so a person doesn't have to. It sweeps an ultrasonic sensor across 180°, turns towards the clearest path, stops if it detects gas, and streams readings to a phone.</p>
+      <p class="intro">Won 1st Prize at the Tech Hunt project expo, IIT Mandi, in 2025.</p>
+      <p class="tech">C++, ESP8266, Arduino, Blynk. Built in a team of three. The drawing shows an example scan.</p>
+      <a class="go" href="https://github.com/Jettgal09/smart-tunnel-explorer-bot">Robot code on GitHub</a>
+    </article>
+  </div>
+
+  <div class="small">
+    <div><h3><a href="https://github.com/Jettgal09/rl-traffic-control">RL Traffic Control</a></h3><p>My first traffic agent. I audited its simulator, found it could not support its own results, and rebuilt the work as GridFlow-RL.</p></div>
+    <div><h3><a href="https://github.com/Jettgal09/smart-medicine-tracker">Smart Medicine Tracker</a></h3><p>A Java desktop app that tracks medicine stock in SQLite and warns before something runs out. Team of three.</p></div>
+    <div><h3><a href="https://github.com/Jettgal09/smart-traffic-system">Smart Traffic System</a></h3><p>An Arduino traffic signal that gives the green to lanes with waiting vehicles, with an emergency override button.</p></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="rows">
+    <div class="row"><p>June to August 2026</p><div><h3>Research Intern, MNIT Jaipur</h3><p class="org">Department of AI and Data Engineering</p><p>Studied vision-language-action models for robotics. Set up the open-source Octo robot model on Linux and took it through to working inference.</p></div></div>
+    <div class="row"><p>2025</p><div><h3>Research Intern, IIT Mandi</h3><p class="org">PRAYAS 3.0: AI, IoT and Robotics</p><p>Built the Smart Tunnel Explorer Bot and received the programme's Academic Excellence Award.</p></div></div>
+    <div class="row"><p>2024</p><div><h3>AI and Machine Learning Intern, Tecore Labs</h3><p>Built machine learning pipelines in Python, from data cleaning to evaluation, and chose models by cross-validation.</p></div></div>
+  </div>
+</div></section>
+
+<section id="education" class="green"><div class="wrap cols">
+  <div><h2>Education</h2>
+    <dl><dt>B.Tech, Computer Science and Engineering</dt><dd>Shri Mata Vaishno Devi University, Katra. 2023 to May 2027.</dd>
+    <dt>Minor in Artificial Intelligence and Data Science</dt><dd>Centre for Continuing Education, IIT Mandi.</dd></dl>
+    <ul class="aw"><li>Academic Excellence Award, IIT Mandi PRAYAS 3.0, 2025</li><li>1st Prize, Tech Hunt project expo, IIT Mandi, 2025</li><li>TOEFL iBT 118/120, 2026</li><li>NPTEL: Natural Language Processing; Digital Image Processing</li></ul></div>
+  <div><h2>Skills</h2>
+    <dl><dt>Languages</dt><dd>Python, C++, C, Java, SQL</dd>
+    <dt>Machine learning</dt><dd>Reinforcement learning (PPO, DQN, A2C, multi-agent), deep learning, CNNs, transfer learning</dd>
+    <dt>Evaluation</dt><dd>Held-out tests, ablations, bootstrap confidence intervals</dd>
+    <dt>Libraries</dt><dd>PyTorch, Stable-Baselines3, Gymnasium, Hugging Face Transformers, scikit-learn, NumPy, pandas, Matplotlib</dd>
+    <dt>Tools</dt><dd>Git, GitHub, Linux, TensorBoard, LaTeX, MySQL, SQLite, Arduino, ESP8266</dd></dl></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap"><h2>Contact</h2><p>For internships, projects or questions about the work above, email is best. I'm in Jaipur, India (UTC+5:30).</p><div class="acts"><a class="btn main" href="mailto:vardhan05dev@gmail.com">vardhan05dev@gmail.com</a><a class="btn" href="https://github.com/Jettgal09">GitHub</a><a class="btn" href="https://www.linkedin.com/in/dev-vardhan-bhamu-74100843a/">LinkedIn</a></div></div></footer>
+<script>
+{
+const $=s=>document.getElementById(s);
+const names=['Eosinophil','Lymphocyte','Monocyte','Neutrophil'],m=[[307,11,5,52],[12,355,1,4],[5,1,364,2],[53,3,5,314]];
+$('cm').innerHTML='<span class="t">Actual</span>'+names.map(n=>`<span class="t">${n.slice(0,5)}.</span>`).join('')+m.map((r,i)=>`<span>${names[i]}</span>`+r.map((v,j)=>`<b style="background:${i==j?'#33343b':v>20?'#f2c037':'#ffffffb8'};color:${i==j?'#fff':'#222329'}">${v}</b>`).join('')).join('');
+const d=[70,78,92,84,66,60,74,98,120,150,172,166,128,96,80,62,58,66,72];
+const xy=(i,r)=>{const a=Math.PI*(1-i/18);return[(200+r*Math.cos(a)).toFixed(1),(200-r*Math.sin(a)).toFixed(1)]};
+const best=d.indexOf(Math.max(...d)),b=xy(best,d[best]);
+$('sweep').innerHTML=`<path d="M200 200L${d.map((r,i)=>xy(i,r).join(' ')).join('L')}Z" fill="#5f8c53" fill-opacity=".55"/>`+d.map((r,i)=>{const p=xy(i,r);return`<circle cx="${p[0]}" cy="${p[1]}" r="3.5" fill="currentColor"/>`}).join('')+`<path d="M200 190L${b.join(' ')}" stroke="#f2c037" stroke-width="5" stroke-linecap="round"/>`;
+$('clear').setAttribute('x',+b[0]+14);$('clear').setAttribute('y',+b[1]+2);$('clear').textContent='Clearest path';
+const vids=[...document.querySelectorAll('video')],btn=$('play');
+const set=on=>{vids.forEach(v=>on?v.play().catch(()=>{}):v.pause());btn.textContent=on?'Pause the simulations':'Play the simulations';btn.dataset.on=on?1:''};
+btn.onclick=()=>set(!btn.dataset.on);
+set(!matchMedia('(prefers-reduced-motion:reduce)').matches);
+}
+</script>
+</body>
+</html>
