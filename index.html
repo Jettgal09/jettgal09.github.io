@@ -109,9 +109,9 @@ footer p{margin-top:12px;color:#e6e6e8;max-width:56ch}
       <ul class="pts">
         <li>I wrote the simulator from scratch, with three-lane roads, queues that block the junction behind them, and real gridlock.</li>
         <li>Traffic is fixed by a seed, so every controller faces exactly the same cars.</li>
-        <li>It is compared with tuned fixed-time, actuated and max-pressure control, on test seeds that training never saw.</li>
-        <li>A one-rule safety shield stops it from holding a green light that moves nobody.</li>
-        <li>The write-up also reports where it loses, and an input I designed that turned out not to help.</li>
+        <li>Cars wait 5–6% less than under a well-tuned actuated controller, confirmed on two separate test sets, and 53% less than under fixed-time signals.</li><li>Around accidents, waiting is 10–13% lower at every grid size than with the best classical controller.</li>
+        <li>A one-rule safety shield stops it from holding a green light that moves nobody. Without it, waiting rises by 25% on the largest grid.</li>
+        <li>I also report where it loses, such as in light traffic.</li>
       </ul>
       <p class="tech">Python, PyTorch, PPO, Stable-Baselines3, NumPy, Pygame</p>
       <a class="go" href="https://github.com/Jettgal09/GridFlow-RL">Code, results and limits on GitHub</a>
